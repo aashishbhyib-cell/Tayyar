@@ -10,5 +10,12 @@
  "soon": "These buttons will start working soon.",
  "newOrders": "New orders",
  "addProduct": "Add product",
- "shopDetails": "Shop details"
+ "shopDetails": "Shop details",
+ "account": "Account",
+ "email": "Email",
+ "password": "Password (8 or more characters)",
+ "login": "Log in",
+ "signup": "Create account",
+ "logout": "Log out",
+ "authError": "That didn't work. Check your email and password, then try again."
 }

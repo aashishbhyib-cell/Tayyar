@@ -1,11 +1,15 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Store } from "lucide-react";
+import { Home, Store, User } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 
-const items = [{ href: "/", key: "customer", icon: Home }, { href: "/seller", key: "myShop", icon: Store }] as const;
+const items = [
+  { href: "/", key: "customer", icon: Home },
+  { href: "/seller", key: "myShop", icon: Store },
+  { href: "/login", key: "account", icon: User },
+] as const;
 
 export function BottomNav() {
   const path = usePathname();

@@ -10,5 +10,12 @@
  "soon": "Ye buttons jald kaam karne lagenge.",
  "newOrders": "Naye Order",
  "addProduct": "Samaan Jodein",
- "shopDetails": "Dukaan ki jaankari"
+ "shopDetails": "Dukaan ki jaankari",
+ "account": "Mera Account",
+ "email": "Email",
+ "password": "Password (kam se kam 8 akshar)",
+ "login": "Login karein",
+ "signup": "Naya account banayein",
+ "logout": "Logout karein",
+ "authError": "Nahi ho paya. Email aur password check karke dobara koshish karein."
 }
