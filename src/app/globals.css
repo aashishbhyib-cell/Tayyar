@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --color-green: #14503c;
+  --color-cream: #f7f0dc;
+  --color-ink: #182b24;
+  --color-marigold: #e9a23b;
+  --font-sans: "Mukta", "Mukta Mahee", system-ui, sans-serif;
+}
+body { background: var(--color-cream); color: var(--color-ink); }

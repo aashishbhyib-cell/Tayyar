@@ -1,0 +1,14 @@
+{
+ "language": "Language",
+ "customer": "Shop",
+ "myShop": "My shop",
+ "headline": "Order now, pick up from your local shop",
+ "step1": "Choose your items",
+ "step2": "Get your pickup token",
+ "step3": "Pay at the shop and collect",
+ "noShops": "No shops have joined yet.",
+ "soon": "These buttons will start working soon.",
+ "newOrders": "New orders",
+ "addProduct": "Add product",
+ "shopDetails": "Shop details"
+}
